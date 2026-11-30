@@ -1,0 +1,22 @@
+
+server:
+  port: 8082
+
+spring:
+  application:
+    name: api-autenticacao
+
+  datasource:
+    url: "jdbc:h2:mem:bd-autenticacao"
+    username: sa
+    password: ""coti""
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
